@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <div style="display:flex; gap:10px; margin-bottom:10px;">
+        <button onclick="changeChartType('bar')">Bar</button>
+        <button onclick="changeChartType('line')">Line</button>
+    </div>
+    <canvas id="chartCanvas"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>🤖 AI Assistant</h2>
+
+    <div id="chat-box"></div>
+
+    <div class="input-box">
+        <input type="text" id="message" placeholder="Ask something...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

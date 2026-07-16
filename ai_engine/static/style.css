@@ -1,0 +1,30 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+}
+
+#chat-box {
+    height: 400px;
+    overflow-y: auto;
+    background: #1e1e1e;
+    padding: 10px;
+}
+
+.input-box {
+    display: flex;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 10px;
+}
+
+.input-box button {
+    padding: 10px;
+}
